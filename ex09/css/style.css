@@ -1,0 +1,133 @@
+:root {
+  --xanh-duong: #1565C0;
+  --xanh-navy: #0d3f7a;
+  --vien-nhat: #e3ebf5;
+  --nen-chip: #E3F0FB;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #E8EEF5;
+  color: #212121;
+}
+
+.the-cv {
+  width: 860px;
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #FFFFFF;
+  box-shadow: 0 12px 32px rgba(13, 63, 122, 0.25);
+}
+
+.cot-trai {
+  background: linear-gradient(180deg, var(--xanh-duong), var(--xanh-navy));
+  color: #FFFFFF;
+  text-align: center;
+  padding: 32px 24px;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 16px;
+  background-color: #FFFFFF;
+  color: var(--xanh-duong);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.ho-ten {
+  font-size: 20px;
+  margin: 0 0 4px;
+}
+
+.chuc-danh {
+  font-style: italic;
+  font-size: 13px;
+  margin: 0 0 22px;
+  opacity: 0.9;
+}
+
+.lien-he {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  font-size: 13px;
+}
+
+.lien-he li {
+  margin-bottom: 10px;
+}
+
+.bieu-tuong {
+  display: inline-block;
+  width: 20px;
+}
+
+.cot-phai {
+  padding: 26px 30px;
+}
+
+.cot-phai h3 {
+  color: var(--xanh-duong);
+  font-size: 15px;
+  border-bottom: 2px solid var(--vien-nhat);
+  padding-bottom: 6px;
+  margin: 20px 0 10px;
+}
+
+.cot-phai section:first-child h3 {
+  margin-top: 0;
+}
+
+.cot-phai p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.ky-nang {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+}
+
+.ky-nang li {
+  background-color: var(--nen-chip);
+  color: var(--xanh-duong);
+  border: 1px solid #BBDEFB;
+  border-radius: 999px;
+  padding: 4px 14px;
+  font-size: 13px;
+}
+
+.lien-ket a {
+  color: var(--xanh-duong);
+}
+
+@media (max-width: 640px) {
+  .the-cv {
+    grid-template-columns: 1fr;
+  }
+}
