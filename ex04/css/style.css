@@ -1,0 +1,69 @@
+:root {
+  --xanh-da-troi: #1565C0;
+  --do-drop-cap: #C62828;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  font-family: "Times New Roman", Times, serif;
+  background-color: #FFFFFF;
+  color: #212121;
+}
+
+.bai-viet {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.bai-viet h1 {
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--xanh-da-troi);
+  font-size: 26px;
+  margin: 0;
+}
+
+.bai-viet h1 span {
+  display: block;
+  font-size: 0.7em;
+  margin-top: 4px;
+}
+
+.anh-banner {
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 16px 0;
+  display: block;
+}
+
+.bai-viet p {
+  text-align: justify;
+  line-height: 1.7;
+  margin: 0 0 14px;
+}
+
+.bai-viet p::first-letter {
+  float: left;
+  font-size: 3rem;
+  font-weight: bold;
+  color: var(--do-drop-cap);
+  line-height: 0.85;
+  padding: 0.1rem 0.35rem 0 0;
+}
+
+.tieu-de-phu {
+  background: var(--xanh-da-troi);
+  color: #FFFFFF;
+  text-align: right;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 6px 12px;
+  margin: 18px 0;
+}
