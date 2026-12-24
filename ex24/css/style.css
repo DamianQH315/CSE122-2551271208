@@ -1,0 +1,28 @@
+:root { --cham: #4f46e5; --chu: #0f172a; --phu: #475569; --vien: #e2e8f0; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; padding: 24px 16px; background: #f1f5f9; color: var(--chu); font: 16px/1.45 Arial, sans-serif; }
+.pricing { max-width: 1000px; margin: auto; }
+header { text-align: center; margin: 0 0 34px; }
+h1 { margin: 0 0 6px; font-size: clamp(24px, 4vw, 32px); }
+header p { margin: 0; color: var(--phu); }
+.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.plan { display: flex; flex-direction: column; min-width: 0; padding: 20px; border: 2px solid var(--vien); border-radius: 14px; background: #fff; box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08); transition: transform 0.25s, box-shadow 0.25s; }
+.plan:not(.hot):hover { transform: translateY(-4px); }
+.plan.hot { border: 2px solid #4f46e5; transform: translateY(-10px); box-shadow: 0 12px 24px rgba(79, 70, 229, 0.22); }
+.badge { align-self: flex-start; margin: 0 0 8px; padding: 4px 9px; border-radius: 999px; background: #f1f5f9; color: var(--phu); font-size: 11px; font-weight: bold; text-transform: uppercase; }
+.hot .badge { background: #eef2ff; color: var(--cham); }
+h2 { margin: 0; font-size: 22px; }
+.price { margin: 8px 0 12px; font-size: 36px; font-weight: bold; line-height: 1; }
+.price span { color: var(--phu); font-size: 14px; font-weight: normal; }
+.plan ul { flex: 1; margin: 0 0 18px; padding-left: 18px; color: var(--phu); }
+.plan li + li { margin-top: 5px; }
+button { padding: 10px 14px; border: 0; border-radius: 8px; background: #f1f5f9; color: var(--chu); font: inherit; font-weight: bold; cursor: pointer; }
+.plan button { width: 100%; }
+.hot button { color: #fff; background: var(--cham); }
+@media (min-width: 769px) { .hot button { position: relative; top: 10px; } }
+button:hover { filter: brightness(0.94); }
+button:focus-visible { outline: 2px solid var(--cham); outline-offset: 3px; }
+.plan-info { width: min(calc(100% - 32px), 360px); padding: 20px; border: 1px solid var(--vien); border-radius: 12px; color: var(--chu); }
+.plan-info::backdrop { background: rgba(15, 23, 42, 0.4); }
+@media (max-width: 768px) { .plans { grid-template-columns: 1fr; } .plan.hot, .plan:not(.hot):hover { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .plan { transition: none; } }
