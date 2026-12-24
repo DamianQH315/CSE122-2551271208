@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>In lịch</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="khung-bai" aria-label="In lịch">
+    <section aria-label="Kết quả in lịch" aria-live="polite" aria-atomic="true">
+      <div class="to-lich" id="ket-qua">
+        <div class="nam" id="lich-nam"></div>
+        <div class="thang" id="lich-thang"></div>
+        <div class="ngay" id="lich-ngay"></div>
+        <div class="thu" id="lich-thu"></div>
+      </div>
+      <p class="chao" id="loi-chao"></p>
+    </section>
+    <form id="form-lich" class="form-lich" aria-label="Tra cứu lịch" novalidate>
+      <div class="truong">
+        <label for="ngay">Ngày</label>
+        <input type="number" inputmode="numeric" id="ngay" name="ngay" min="1" max="31" required aria-describedby="loi-nhap">
+      </div>
+      <div class="truong">
+        <label for="thang">Tháng</label>
+        <input type="number" inputmode="numeric" id="thang" name="thang" min="1" max="12" required aria-describedby="loi-nhap">
+      </div>
+      <div class="truong">
+        <label for="nam">Năm</label>
+        <input type="number" inputmode="numeric" id="nam" name="nam" min="1" max="9999" required aria-describedby="loi-nhap">
+      </div>
+      <button type="submit">In lịch</button>
+      <p id="loi-nhap" class="loi-nhap" role="alert"></p>
+    </form>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

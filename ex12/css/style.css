@@ -1,0 +1,55 @@
+:root { --do: #C62828; --xanh: #1565C0; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 20px 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #212121;
+  background: #f2f6f9 url("../images/nen.gif") repeat;
+}
+.khung-bai {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.16);
+}
+.to-lich {
+  padding: 16px 12px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.nam { color: var(--do); font-size: 14px; }
+.thang, .thu { color: var(--xanh); font-size: 18px; }
+.ngay { margin-top: 4px; color: var(--do); font-size: 52px; line-height: 1.1; }
+.chao { margin: 16px 0; color: var(--do); font-size: 17px; font-style: italic; text-align: center; }
+.form-lich {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+  border: 2px solid var(--xanh);
+  border-radius: 8px;
+}
+.truong { flex: 1; min-width: 0; }
+.truong label { display: block; margin-bottom: 4px; font-size: 14px; }
+.truong input, .form-lich button { min-height: 42px; border-radius: 6px; font: inherit; }
+.truong input { width: 100%; padding: 6px; border: 1px solid #ccc; color: inherit; background: #fff; }
+.form-lich button { align-self: flex-end; padding: 6px 10px; border: 0; background: #546e7a; color: #fff; cursor: pointer; }
+.form-lich button:hover { background: #405760; }
+.form-lich :focus-visible { outline: 2px solid var(--xanh); outline-offset: 2px; }
+.truong input[aria-invalid="true"] { border-color: var(--do); }
+.loi-nhap { flex-basis: 100%; margin: 0; color: var(--do); font-size: 14px; }
+.loi-nhap:empty { display: none; }
+@media (max-width: 390px) {
+  .khung-bai { padding: 14px; }
+  .form-lich { padding: 10px; }
+  .form-lich button { flex-basis: 100%; }
+}
