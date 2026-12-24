@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #212121; font: 16px/1.5 Arial, sans-serif; }
+.cong-thong-tin {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr) 160px;
+  grid-template-areas: "banner banner banner" "menu main qc";
+  grid-template-rows: auto 1fr;
+  min-height: 100vh;
+  max-width: 1300px;
+  margin: auto;
+}
+.banner { grid-area: banner; display: flex; align-items: center; gap: 16px; padding: 10px 18px; background: #C62828 url('../images/nen-banner.jpg') center / cover; background-blend-mode: multiply; color: #fff; }
+.banner img { width: 66px; height: 66px; object-fit: contain; }
+h1 { margin: 0; font-size: clamp(20px, 4vw, 28px); }
+.menu { grid-area: menu; padding: 12px; background: linear-gradient(#C62828, #8E0000); }
+.menu a { display: block; padding: 9px 11px; border-radius: 5px; color: #fff; font-weight: bold; text-decoration: none; }
+.menu a:hover, .menu a:focus-visible { background: rgba(255, 255, 255, 0.16); }
+.noi-dung { grid-area: main; min-width: 0; padding: 16px; background: #fff; }
+.menu-con { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 14px; border-radius: 8px; background: #FFE082; }
+.menu-con a:not(:first-child)::before { content: '•'; margin-right: 6px; }
+.menu-con a { color: #553300; text-decoration: none; }
+.menu-con a:hover { text-decoration: underline; }
+.bai-tap { padding: 14px; border: 1px solid #e0e0e0; border-radius: 8px; }
+.menu-con + .bai-tap { margin-top: 12px; }
+.bai-tap h2 { margin: 0 0 10px; font-size: 17px; }
+.bai-tap p, .bai-tap ul { margin: 0; }
+.minh-hoa { padding: 12px; background: #f7f7f7; font-family: 'Times New Roman', serif; text-align: center; }
+.minh-hoa p:first-child { margin-bottom: 4px; font-size: 20px; font-weight: bold; }
+.chu-de:not(.mac-dinh) { display: none; }
+.noi-dung:has(.chu-de:target) .chu-de:not(:target) { display: none; }
+.noi-dung .chu-de:target { display: block; }
+.quang-cao { grid-area: qc; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 16px 12px; }
+.quang-cao img { display: block; max-width: 100%; height: auto; }
+@media (max-width: 720px) {
+  .cong-thong-tin { grid-template-columns: minmax(0, 1fr); grid-template-areas: "banner" "menu" "main" "qc"; grid-template-rows: auto; }
+  .quang-cao { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+}
