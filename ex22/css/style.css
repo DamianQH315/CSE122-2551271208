@@ -1,0 +1,22 @@
+:root {
+  --nen: #ffffff; --chu: #0f172a; --the: #f1f5f9; --vien: #e2e8f0; --nhan: #2563eb; --cham: #ffffff;
+}
+body.toi {
+  --nen: #0f172a; --chu: #e2e8f0; --the: #1e293b; --vien: #334155; --nhan: #60a5fa;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; padding: 24px 16px; background: var(--nen); color: var(--chu); font: 16px/1.55 Arial, sans-serif; }
+body, .the, .thanh-dau, .cong-gat, h2, .trang-thai { transition: color 0.3s, background-color 0.3s, border-color 0.3s; }
+.khung { max-width: 900px; margin: auto; }
+.thanh-dau { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--vien); }
+h1 { margin: 0; font-size: clamp(22px, 4vw, 28px); line-height: 1.25; }
+.cong-gat { position: relative; flex: 0 0 64px; width: 64px; height: 32px; border: 0; border-radius: 999px; background: var(--nhan); cursor: pointer; }
+.cong-gat::before { content: ''; position: absolute; top: 4px; left: 4px; width: 24px; height: 24px; border-radius: 50%; background: var(--cham); transition: transform 0.3s; }
+.cong-gat[aria-checked='true']::before { transform: translateX(32px); }
+.cong-gat:focus-visible { outline: 2px solid var(--nhan); outline-offset: 3px; }
+.danh-sach-the { display: grid; gap: 12px; margin-top: 16px; }
+.the { padding: 14px 16px; border: 1px solid var(--vien); border-radius: 10px; background: var(--the); }
+h2 { margin: 0 0 4px; color: var(--nhan); font-size: 18px; }
+p { margin: 0; }
+.trang-thai { margin-top: 16px; color: var(--nhan); }
+@media (prefers-reduced-motion: reduce) { *, *::before { transition: none !important; } }
