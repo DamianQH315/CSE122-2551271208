@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px 14px; background: #101418; color: #fff; font: 16px Arial, sans-serif; }
+.phong-thi-nghiem { max-width: 960px; margin: 0 auto; }
+.bo-loc { position: absolute; }
+.khung-anh { margin: 0 0 14px; padding: 20px; border-radius: 12px; background: #1c2226; text-align: center; }
+#anh-mau { display: block; width: min(100%, 200px); height: auto; margin: auto; transition: filter 0.3s, opacity 0.3s, transform 0.3s; }
+.khung-anh figcaption { margin-top: 8px; color: #ffd76f; background: linear-gradient(180deg, #fff6b5 10%, #e1ac33 48%, #fff0a0 72%, #b67a15); background-clip: text; -webkit-text-fill-color: transparent; font: italic bold 30px/1.2 Georgia, serif; }
+.thanh-nut { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 10px; border-radius: 10px; background: #232b30; }
+button { padding: 7px 9px; border: 0; border-radius: 5px; background: #354047; color: #fff; font: inherit; font-size: 13px; cursor: pointer; }
+button:hover { background: #44545d; }
+button[aria-pressed='true'] { background: #0d6efd; }
+button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+#anh-mau[data-effect='gray'] { filter: grayscale(1); }
+#anh-mau[data-effect='xray'] { filter: grayscale(1) invert(1); }
+#anh-mau[data-effect='invert'] { filter: invert(1); }
+#anh-mau[data-effect='flip-h'] { transform: scaleX(-1); }
+#anh-mau[data-effect='flip-v'] { transform: scaleY(-1); }
+#anh-mau[data-effect='glow'] { filter: drop-shadow(0 0 10px #ffcc42) drop-shadow(0 0 6px #ff9c33); }
+#anh-mau[data-effect='shadow'] { filter: drop-shadow(3px 3px 3px #000); }
+#anh-mau[data-effect='bold-shadow'] { filter: drop-shadow(7px 7px 2px #000) drop-shadow(3px 3px 2px #000); }
+#anh-mau[data-effect='drop-shadow'] { filter: drop-shadow(8px 10px 8px #64748b); }
+#anh-mau[data-effect='blur'] { filter: blur(3px); }
+#anh-mau[data-effect='wave'] { filter: url('#song'); }
+#anh-mau[data-effect='mask'] { mask-image: radial-gradient(ellipse at center, #000 35%, transparent 72%); }
+#anh-mau[data-effect='alpha'] { opacity: 0.4; }
+@media (prefers-reduced-motion: reduce) { #anh-mau { transition: none; } }

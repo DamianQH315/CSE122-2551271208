@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phòng thí nghiệm hiệu ứng ảnh</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="phong-thi-nghiem" aria-label="Phòng thí nghiệm hiệu ứng ảnh">
+    <svg class="bo-loc" width="0" height="0" aria-hidden="true" focusable="false">
+      <defs>
+        <filter id="song" x="-20%" y="-20%" width="140%" height="140%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.017 0.045" numOctaves="2" seed="8" result="nhieu" />
+          <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="24" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+      </defs>
+    </svg>
+    <figure class="khung-anh">
+      <img id="anh-mau" data-effect="gray" src="images/hoahong.gif" alt="Hoa hồng" width="400" height="400">
+      <figcaption>Special For You</figcaption>
+    </figure>
+    <div class="thanh-nut" role="group" aria-label="Hiệu ứng ảnh">
+      <button type="button" data-effect="gray" aria-pressed="true">Gray</button>
+      <button type="button" data-effect="xray" aria-pressed="false">Xray</button>
+      <button type="button" data-effect="invert" aria-pressed="false">Invert</button>
+      <button type="button" data-effect="flip-h" aria-pressed="false">FlipH</button>
+      <button type="button" data-effect="flip-v" aria-pressed="false">FlipV</button>
+      <button type="button" data-effect="glow" aria-pressed="false">Glow</button>
+      <button type="button" data-effect="shadow" aria-pressed="false">Shadow</button>
+      <button type="button" data-effect="bold-shadow" aria-pressed="false">Bold Shadow</button>
+      <button type="button" data-effect="drop-shadow" aria-pressed="false">DropShadow</button>
+      <button type="button" data-effect="blur" aria-pressed="false">Blur</button>
+      <button type="button" data-effect="wave" aria-pressed="false">Wave</button>
+      <button type="button" data-effect="mask" aria-pressed="false">Mask</button>
+      <button type="button" data-effect="alpha" aria-pressed="false">Alpha</button>
+    </div>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
