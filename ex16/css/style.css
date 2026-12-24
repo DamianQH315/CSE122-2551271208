@@ -1,0 +1,25 @@
+:root { --tim: #6d28d9; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 28px 12px; background: #f5f3ff; color: #1f2937; font-family: Arial, Helvetica, sans-serif; }
+.ung-dung { max-width: 600px; margin: 0 auto; overflow: hidden; background: #fff; border-radius: 12px; box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1); }
+header { padding: 18px 24px; background: var(--tim); color: #fff; }
+h1 { margin: 0 0 6px; font-size: clamp(21px, 4vw, 25px); }
+header p { margin: 0; font-size: 14px; line-height: 1.5; }
+.thanh-nhap { display: flex; gap: 10px; padding: 18px 24px 8px; }
+.thanh-nhap input { flex: 1; min-width: 0; border: 1px solid #ddd6fe; border-radius: 7px; padding: 9px 12px; font: inherit; }
+button { border: 0; font: inherit; cursor: pointer; }
+.thanh-nhap button { padding: 8px 14px; border-radius: 7px; background: var(--tim); color: #fff; }
+:focus-visible { outline: 2px solid var(--tim); outline-offset: 2px; }
+ul { list-style: none; margin: 0; padding: 0 24px; }
+li { display: flex; align-items: center; gap: 8px; border-bottom: 1px dashed #ede9fe; }
+.nut-viec { display: flex; flex: 1; min-width: 0; align-items: center; gap: 10px; min-height: 46px; padding: 8px 0; background: transparent; color: inherit; text-align: left; }
+.o-kiem { display: grid; place-items: center; flex: 0 0 19px; height: 19px; border: 1px solid #c4b5fd; border-radius: 4px; color: #fff; font-size: 13px; }
+.ten-viec { overflow-wrap: anywhere; }
+.done .o-kiem { border-color: var(--tim); background: var(--tim); }
+.done .o-kiem::after { content: '✓'; }
+.done .ten-viec { color: #9ca3af; text-decoration: line-through; }
+.nut-xoa { flex-shrink: 0; padding: 5px 12px; border-radius: 6px; background: #fde2e2; color: #b91c1c; }
+.chan-trang { padding: 14px 24px 16px; color: #6b7280; font-size: 14px; }
+@media (max-width: 420px) {
+  header, .thanh-nhap, ul, .chan-trang { padding-inline: 14px; }
+}
