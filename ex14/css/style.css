@@ -1,0 +1,17 @@
+:root { --xanh: #2e7d32; --xanh-dam: #1b5e20; --vien: #e0e6df; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px 12px; background: #eef5ed; color: #26332a; font-family: Arial, Helvetica, sans-serif; }
+.chuyen-de { max-width: 1000px; margin: 0 auto; overflow: hidden; border-radius: 10px; background: #fff; box-shadow: 0 8px 24px rgba(27, 94, 32, 0.13); }
+header { padding: 18px; background: var(--xanh); color: #ffeb3b; text-align: center; }
+h1 { margin: 0; font-size: clamp(21px, 4vw, 27px); }
+.dan-nhap { margin: 0; padding: 14px 24px; border-bottom: 1px solid var(--vien); color: var(--xanh-dam); font-style: italic; line-height: 1.55; }
+.luoi-ky-quan { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; padding: 20px 24px; }
+.the { min-width: 0; overflow: hidden; border: 1px solid var(--vien); border-radius: 8px; }
+.the img { display: block; width: 100%; height: 150px; object-fit: cover; border-bottom: 3px solid var(--xanh); }
+.the h2 { margin: 12px 12px 6px; color: var(--xanh-dam); font-size: 17px; }
+.the p { margin: 0 12px 12px; font-size: 14px; line-height: 1.55; }
+@media (max-width: 700px) { .luoi-ky-quan { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) {
+  .luoi-ky-quan { grid-template-columns: 1fr; padding: 16px; }
+  .dan-nhap { padding: 14px 16px; }
+}
