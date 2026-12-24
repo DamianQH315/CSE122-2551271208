@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 28px 16px; background: #fff; color: #212121; font: 16px/1.6 Georgia, 'Times New Roman', serif; }
+.bai-viet { display: grid; grid-template-columns: 300px 1fr; align-items: start; gap: 24px; max-width: 940px; margin: auto; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; border-radius: 8px; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2); }
+h1 { margin: 0 0 12px; color: #C9A227; font-size: 28px; line-height: 1.25; text-shadow: 1px 1px #855a12, 2px 3px 4px rgba(95, 60, 15, 0.28); }
+.noi-dung { border: 2px dashed #E07B00; border-radius: 8px; padding: 14px 16px; }
+p { margin: 0; text-align: justify; }
+p + p { margin-top: 12px; }
+strong { color: #C62828; }
+@media (max-width: 700px) { .bai-viet { grid-template-columns: 1fr; gap: 20px; } figure { width: min(100%, 500px); margin-inline: auto; } }
